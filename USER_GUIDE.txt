@@ -1,0 +1,268 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║     ENHANCED COST-BENEFIT ANALYSIS MODEL - USER GUIDE                    ║
+║                    Nigerian Naira Version                                 ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+📁 YOUR FILES:
+   1. Enhanced_Cost_Benefit_Analysis_Naira.xlsx (empty template)
+   2. Enhanced_Cost_Benefit_Analysis_Naira_WITH_SAMPLES.xlsx (with sample data)
+   3. Copy of ACE_Cost_Baseline_Template.xlsx (reference template)
+
+💰 CURRENCY: Nigerian Naira (₦)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 4 SHEETS IN YOUR MODEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SHEET 1: "Dashboard & Charts" 
+   → Visual summary with 4 charts
+   → Key metrics at a glance
+   → Perfect for presentations!
+
+SHEET 2: "Enhanced Cost Input" 
+   → Enter your costs here (3 columns)
+   → 5 major sections, 30+ categories
+   → Includes hidden costs!
+
+SHEET 3: "Enhanced Benefits"
+   → Enter your benefits (1 column)
+   → 14 benefit categories
+   
+SHEET 4: "Analysis & Summary"
+   → Automatic calculations
+   → ROI, savings, break-even
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✨ WHAT'S NEW IN THIS ENHANCED MODEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ VISUALIZATION DASHBOARD with 4 charts
+✓ 5 major cost sections (vs 1 simple list)
+✓ HIDDEN OPERATIONAL COSTS section (critical!)
+✓ 30+ granular cost categories (vs 8)
+✓ 14 benefit categories (vs 8)
+✓ Nigerian-specific costs (generators, diesel, cooling)
+✓ Professional Services breakdown
+✓ FTE costs separated
+✓ All ROI and benefits analysis
+✓ Nigerian Naira (₦) currency
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 SHEET 1: DASHBOARD & CHARTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+This is your PRESENTATION sheet! It includes:
+
+1. KEY METRICS SUMMARY TABLE
+   - Total 5-Year Legacy Costs
+   - Total 5-Year Digital Costs
+   - Total Benefits
+   - Net Savings
+   - ROI Percentage
+   - Annual Cost Reduction
+
+2. CHART 1: Legacy vs Digital Costs (Bar Chart)
+   - Visual comparison of annual costs
+
+3. CHART 2: 5-Year Cumulative Savings (Line Chart)
+   - Shows when you break even
+   - Tracks savings over time
+
+4. CHART 3: Cost Breakdown by Category (Pie Chart)
+   - Shows where your legacy costs go
+   - Identifies biggest cost areas
+
+5. CHART 4: Top Benefits (Bar Chart)
+   - Shows your biggest benefits
+   - Helps prioritize transformation
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✏️ SHEET 2: ENHANCED COST INPUT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Enter costs in 3 columns:
+  Column C: Legacy System Cost (Annual) - What you pay NOW
+  Column D: Digital/Cloud Cost (Annual) - What you'll pay AFTER
+  Column E: Implementation Cost (One-time) - Migration cost
+
+5 MAJOR SECTIONS:
+
+1. IT RUNNING COSTS (8 categories)
+   - Software as a Service (SaaS)
+   - Software Licenses (On-premise)
+   - Hosting Services
+   - Cloud Spend (Azure/AWS/GCP)
+   - Support & Maintenance
+   - Data Centre Costs
+   - Hardware (Servers, Storage)
+   - Network Infrastructure
+
+2. PROFESSIONAL SERVICES (4 categories)
+   - Contractors/Consultants
+   - Managed Services
+   - Implementation Partners
+   - Training & Certification
+
+3. PEOPLE COSTS (FTE) (4 categories)
+   - IT Staff Salaries
+   - Business Staff Time
+   - Help Desk Support Staff
+   - Development Team
+
+4. OPERATIONAL COSTS (6 categories)
+   - Power/Electricity (Servers)
+   - Generator & Diesel ⚡ (Nigeria-specific!)
+   - Cooling/AC for Server Rooms
+   - Internet Connectivity
+   - Physical Security
+   - Backup & Recovery Systems
+
+5. HIDDEN OPERATIONAL COSTS (5 categories) 🔥 IMPORTANT!
+   - Manual Workarounds
+   - Duplicate Tools/Licenses
+   - Failed Change/Rework
+   - System Downtime Losses
+   - Data Quality Issues
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✏️ SHEET 3: ENHANCED BENEFITS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Enter annual benefit value in Column B:
+
+14 BENEFIT CATEGORIES:
+1. Reduced System Downtime
+2. Increased Staff Productivity
+3. Lower Maintenance Costs
+4. Energy Savings (Power/Generator)
+5. Eliminated Generator/Diesel Costs ⚡
+6. Reduced Cooling/AC Costs
+7. Scalability Benefits
+8. Faster Deployment/Time-to-Market
+9. Improved Security & Compliance
+10. Remote Work Enablement
+11. Reduced Manual Workarounds
+12. Better Data Quality
+13. Disaster Recovery Improvements
+14. Reduced Physical Security Costs
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 SHEET 4: ANALYSIS & SUMMARY
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+AUTOMATIC CALCULATIONS:
+✓ Year-by-year cost comparison
+✓ Annual benefits tracking
+✓ Net savings per year
+✓ Cumulative savings (shows break-even point)
+✓ Total 5-year costs and benefits
+✓ ROI percentage
+✓ Annual cost reduction
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🇳🇬 NIGERIAN BUSINESS CONTEXT
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+CRITICAL COSTS TO INCLUDE:
+
+1. GENERATOR & DIESEL COSTS
+   - Diesel fuel (monthly consumption)
+   - Generator maintenance
+   - Generator repairs
+   - This is often ₦3-5M/month for medium companies!
+
+2. POWER/ELECTRICITY
+   - NEPA/PHCN bills
+   - UPS/Inverter systems
+   - Battery replacements
+   - Power backup infrastructure
+
+3. COOLING COSTS
+   - 24/7 AC for server rooms
+   - In Nigerian heat, this is expensive!
+   - Cloud migration eliminates this entirely
+
+4. INTERNET REDUNDANCY
+   - Budget for 2-3 ISPs for reliability
+   - Essential for cloud operations
+   - Include in Digital Costs
+
+5. HIDDEN COSTS (Often 20-30% of total!)
+   - Staff time on manual workarounds
+   - Duplicate software licenses
+   - Failed projects and rework
+   - Revenue lost during outages
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 SAMPLE DATA INSIGHTS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+The WITH_SAMPLES file shows a realistic Nigerian scenario:
+
+ANNUAL COSTS:
+  Legacy: ₦933,000,000/year
+  Digital: ₦506,000,000/year
+  Implementation: ₦158,000,000 (one-time)
+
+ANNUAL BENEFITS: ₦468,000,000
+
+RESULTS:
+  Annual Savings: ₦427,000,000
+  Break-even: 2.1 months! 🎉
+  5-Year ROI: 161%
+  Total 5-Year Savings: ₦4.3 BILLION
+
+KEY WINS:
+  ✓ Generator costs ELIMINATED (₦45M/year)
+  ✓ Cooling costs reduced 92% (₦23M/year)
+  ✓ Hidden costs reduced 82% (₦157M/year)
+  ✓ Manual workarounds reduced 83% (₦50M/year)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ QUICK START (5 STEPS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Open the WITH_SAMPLES file to see how it works
+2. Open the empty template for your actual data
+3. Go to "Enhanced Cost Input" sheet
+4. Fill in your costs (Columns C, D, E)
+5. Go to "Enhanced Benefits" sheet
+6. Fill in your benefits (Column B)
+7. Go to "Dashboard & Charts" to see results!
+8. Use Dashboard for presentations to stakeholders
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 TIPS FOR ACCURATE ANALYSIS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. BE REALISTIC - Don't underestimate implementation costs
+2. BE CONSERVATIVE - Under-promise on benefits
+3. INCLUDE HIDDEN COSTS - They're often 20-30% of total
+4. GET INPUT - From IT, Finance, and Operations teams
+5. DOCUMENT ASSUMPTIONS - Use the Notes column
+6. UPDATE REGULARLY - Review quarterly with real data
+7. CONSIDER RISKS - Add 20% buffer for unexpected issues
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+□ Review the WITH_SAMPLES file
+□ Open the empty template
+□ Fill Sheet 2: Enhanced Cost Input (all 5 sections)
+□ Fill Sheet 3: Enhanced Benefits (14 categories)
+□ Review Sheet 4: Analysis & Summary
+□ Check Dashboard charts
+□ Review ROI percentage
+□ Check break-even point
+□ Present to stakeholders using Dashboard!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 READY TO GO! This is the ultimate cost-benefit analysis tool for
+   Nigerian digital transformation projects.
+
+   Combines the best of ACE Template's granular tracking with
+   comprehensive ROI analysis and visual dashboards!
+
+╚═══════════════════════════════════════════════════════════════════════════╝

@@ -1,0 +1,223 @@
+╔═══════════════════════════════════════════════════════════════════════════╗
+║     COST-BENEFIT ANALYSIS MODEL - NIGERIAN NAIRA VERSION                 ║
+╚═══════════════════════════════════════════════════════════════════════════╝
+
+📁 YOUR FILES:
+   1. Cost_Benefit_Analysis_Model_Naira.xlsx (empty template)
+   2. Cost_Benefit_Analysis_Model_Naira_WITH_SAMPLES.xlsx (with sample data)
+
+💰 CURRENCY: Nigerian Naira (₦)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📥 HOW TO DOWNLOAD
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Look in your file explorer (left sidebar)
+2. Find "Cost_Benefit_Analysis_Model_Naira.xlsx"
+3. Right-click → Download
+4. Save to your computer
+5. Open with Excel, Google Sheets, or LibreOffice
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📊 3 SHEETS IN YOUR MODEL
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+SHEET 1: "Cost Input" 
+   → Enter your costs here in Naira (₦)
+   
+SHEET 2: "Benefits"
+   → Enter your benefits here in Naira (₦)
+   
+SHEET 3: "Analysis & Summary"
+   → View results here (automatic calculations in Naira)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✏️ WHAT TO ENTER - SHEET 1: "COST INPUT"
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For each of 8 departments, enter amounts in NAIRA:
+
+Column B: LEGACY COST (Annual)
+   → What you pay NOW per year with old systems
+   → Example: ₦75,000,000/year for current servers
+
+Column C: DIGITAL COST (Annual)  
+   → What you'll pay per year AFTER going digital/cloud
+   → Example: ₦45,000,000/year for cloud hosting
+
+Column D: IMPLEMENTATION COST (One-time)
+   → One-time cost to migrate to new system
+   → Example: ₦30,000,000 for migration and setup
+
+8 DEPARTMENTS:
+1. IT Infrastructure (servers, hardware, data center)
+2. Software Licenses (apps, tools, subscriptions)
+3. IT Staff (salaries, training)
+4. Data Storage (storage systems, backups)
+5. Network & Security (firewalls, VPN, security)
+6. Help Desk Support (support staff, ticketing)
+7. Backup & Recovery (backup systems, DR)
+8. Development & Testing (dev environments, CI/CD)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✏️ WHAT TO ENTER - SHEET 2: "BENEFITS"
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+For each of 8 benefits, enter amounts in NAIRA:
+
+Column B: ANNUAL VALUE
+   → How much this benefit is worth per year
+   → Example: ₦22,500,000/year from reduced downtime
+
+8 BENEFITS:
+1. Reduced Downtime (less system failures)
+2. Increased Productivity (staff efficiency)
+3. Lower Maintenance Costs (less manual work)
+4. Energy Savings (cloud vs on-premise power - important in Nigeria!)
+5. Scalability Benefits (easier to grow)
+6. Faster Deployment (quicker projects)
+7. Improved Security (better protection)
+8. Remote Work Enablement (work from anywhere)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+📈 WHAT YOU GET - SHEET 3: "ANALYSIS & SUMMARY"
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+AUTOMATIC CALCULATIONS (in Naira):
+
+✓ Total 5-Year Legacy Costs
+✓ Total 5-Year Digital Costs  
+✓ Total 5-Year Benefits
+✓ Total Net Savings (or loss)
+✓ ROI Percentage
+✓ Break-even Year
+✓ Year-by-year savings
+✓ Cumulative savings over time
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💡 SAMPLE SCENARIO (Included in the WITH_SAMPLES file)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+COSTS:
+Legacy: ₦442,500,000/year (what you pay now)
+Digital: ₦315,000,000/year (what you'll pay)
+Implementation: ₦112,500,000 (one-time)
+
+BENEFITS:
+₦172,500,000/year (productivity, savings, etc.)
+
+RESULT:
+Annual savings: ₦127,500,000
+Annual benefits: ₦172,500,000
+Total annual gain: ₦300,000,000
+Break-even: ~4.5 months
+5-Year ROI: 82.2% (Excellent!)
+Total 5-year savings: ₦1,387,500,000
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🇳🇬 NIGERIAN CONTEXT - IMPORTANT CONSIDERATIONS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+ENERGY SAVINGS:
+- Power costs in Nigeria are HIGH (NEPA/PHCN + generators + diesel)
+- Cloud migration can save significant generator/diesel costs
+- Include: Electricity bills, generator maintenance, diesel fuel
+- This is often one of the BIGGEST benefits for Nigerian companies!
+
+INTERNET CONNECTIVITY:
+- Factor in reliable internet costs for cloud access
+- Consider backup internet connections
+- Include in Digital Costs (Column C)
+
+STAFF CONSIDERATIONS:
+- Retraining costs for cloud/digital skills
+- Potential salary adjustments for new skills
+- Consider local vs international cloud expertise costs
+
+IMPLEMENTATION TIMELINE:
+- Account for Nigerian business environment
+- Consider longer implementation due to infrastructure
+- Add buffer for unexpected delays (20-30%)
+
+CURRENCY FLUCTUATION:
+- If using international cloud providers (AWS, Azure, Google)
+- They may charge in USD/EUR
+- Consider exchange rate risks in your planning
+- Add contingency for Naira depreciation
+
+LOCAL CLOUD PROVIDERS:
+- Consider Nigerian cloud providers (MainOne, Rack Centre, etc.)
+- May offer Naira pricing and local support
+- Compare with international providers
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+⚡ 3-MINUTE SETUP
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Download Cost_Benefit_Analysis_Model_Naira.xlsx
+2. Open it in Excel
+3. Go to "Cost Input" sheet
+4. Enter your costs in Naira (Columns B, C, D)
+5. Go to "Benefits" sheet  
+6. Enter your benefits in Naira (Column B)
+7. Go to "Analysis & Summary" sheet
+8. See your ROI and savings in Naira!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✅ CHECKLIST
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+□ Download the Naira Excel file
+□ Open in Excel/Google Sheets
+□ Review the WITH_SAMPLES file to see how it works
+□ Fill Sheet 1: Cost Input (3 columns in Naira)
+□ Fill Sheet 2: Benefits (1 column in Naira)
+□ Review Sheet 3: Analysis & Summary
+□ Check ROI percentage
+□ Check break-even year
+□ Consider Nigerian-specific factors (power, internet, etc.)
+□ Make your decision!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+💼 TIPS FOR NIGERIAN BUSINESSES
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. DON'T FORGET GENERATOR COSTS
+   - Diesel, maintenance, repairs
+   - This can be ₦5-20M/year for medium companies
+   - Cloud migration eliminates most of this!
+
+2. POWER BACKUP
+   - UPS systems, inverters, batteries
+   - Maintenance and replacement costs
+   - Cloud reduces these significantly
+
+3. PHYSICAL SECURITY
+   - Security guards for server rooms
+   - Access control systems
+   - Cloud eliminates these costs
+
+4. COOLING COSTS
+   - AC for server rooms (24/7)
+   - In Nigerian heat, this is expensive!
+   - Cloud saves this entirely
+
+5. INTERNET REDUNDANCY
+   - Budget for 2-3 ISPs for reliability
+   - Essential for cloud operations
+   - Include in Digital Costs
+
+6. LOCAL SUPPORT
+   - Consider local cloud consultants
+   - Training for your team
+   - Ongoing support costs
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 READY TO GO! Your Nigerian Naira model is complete and ready to use.
+
+All amounts in Nigerian Naira (₦)
+Realistic sample data included
+Designed for Nigerian business environment
+
+╚═══════════════════════════════════════════════════════════════════════════╝
